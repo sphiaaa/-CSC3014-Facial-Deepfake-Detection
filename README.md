@@ -1,9 +1,4 @@
-# -CSC3014-Facial-Deepfake-Detection
-Assignment submission for the CSC3014 Computer Vision course. Contains code and report.
-
-# Exploring Temporal Modelling Efficacy: A Lightweight Deepfake Video Detection Method for Social Media
-
-CSC3014 Computer Vision, Assignment 2 (Part II)
+# CSC3014 Computer Vision, Assignment 2 (Part II)
 
 **Authors:** Chan Shi Teng, Sophia Lee Joon Yi
 
@@ -13,8 +8,9 @@ A lightweight adaptation of Ismail et al. (2021): YOLOv8n-face for face detectio
 
 | File | What it is |
 |---|---|
-| `CSC3014_Computer_Vision_Assignment_2.ipynb` | Full notebook: preprocessing, feature extraction, training, evaluation |
+| `CSC3014_Computer_Vision_Assignment_2_Code.ipynb` | Full notebook: preprocessing, feature extraction, training, evaluation |
 | `report/CSC3014_CV_Assignment_2_Report.pdf` | The IEEE Access-style report |
+| requirements.txt | A list of required downloads to run the notebook |
 
 The feature .zip file is **not** included due to size limitations.
 
@@ -62,10 +58,10 @@ Install the dependencies with `pip install -r requirements.txt` if running outsi
 ## Data
 Due to computational and storage constraints, the original datasets were not used. Instead, data was obtained from Kaggle under these links:
 - FaceForensics++ (c23): https://github.com/ondyari/faceforensics / https://www.kaggle.com/datasets/xdxd003/ff-c23
-- FaceForensics++ (c40): https://www.kaggle.com/datasets/abbasaliyev/ffpp-core-c40-faces-f64/data
+- FaceForensics++ (c40): https://www.kaggle.com/datasets/abbasaliyev/ffpp-core-c40-videos/code
 - Celeb DF (v2): https://github.com/yuezunli/celeb-deepfakeforensics / https://www.kaggle.com/datasets/reubensuju/celeb-df-v2
 
-###Original Datasets
+### Original Datasets
 - FaceForensics++ (c23, c40): https://github.com/ondyari/FaceForensics
 - Celeb-DF v2: https://github.com/yuezunli/celeb-deepfakeforensics
 - YOLOv8n-face weights (community-trained): https://github.com/akanametov/yolo-face
