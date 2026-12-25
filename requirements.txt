@@ -1,0 +1,13 @@
+kagglehub
+numpy
+pandas
+matplotlib
+scikit-learn
+opencv-python
+pillow
+tqdm
+ipywidgets
+torch
+timm
+ultralytics
+tensorflow==2.22.0
